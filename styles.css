@@ -1,0 +1,82 @@
+body {
+    background-color: #792359;
+    font-family: "Iceberg", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+}
+header {
+    background-color: #e0ff4f;
+    width: 90%;
+    margin: auto;
+    overflow: auto;
+    padding-bottom: 50px;
+    padding-left: 5px;
+}
+
+h1 {
+    font-size: 400%;
+    border-style: solid;
+    border-left-width: 20px;
+    border-color: #e0ff4f;
+}
+
+h2{
+    font-size: 200%;
+    width: 300px;
+    background-color: #e0ff4f;
+}
+
+p{
+    font-size: 150%;
+}
+
+.enlace {
+    color: #e0ff4f;
+    text-decoration: none;
+}
+
+.presentacion {
+    width: 60%;
+    font-size: 200%;
+    display: flex;
+    align-items: flex-start;
+    float: left;
+    border-width: 0px;
+    border-bottom-width: 100px;
+    border-left-width: 20px;
+    border-style: solid;
+    border-color: #e0ff4f;
+    
+}
+.coliseo {
+    float: right;
+    width: 400px;
+    height: 500px;
+}
+nav a {
+    font-size: 150%;
+    text-decoration: none;
+    color: black;
+    padding: 1%;
+    border-width: 1%;
+    border-left: 70px;
+    border-style: solid;
+    border-color: #e0ff4f;
+    background-color: #792359;
+}
+
+.contenedor-personajes{
+    background-color: #e0ff4f;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.tarjeta-personaje {
+    text-align: center;
+}
+
+.character {
+    width: 200px;
+}
