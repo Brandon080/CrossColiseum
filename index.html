@@ -5,104 +5,99 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>CrossColiseum</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Iceberg&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="styles.css">
-    <style>
-    @import url('https://fonts.googleapis.com/css2?family=Iceberg&display=swap');
-    </style>
 </head>
+
 <body>
 <header>
-    <h1>CrossColiseum</h1>
-    <p class="presentacion">Un juego de combate en primera persona, en el cual puedes luchar con tu heroe contra los gladeadores enemigos.
-        Disfruta de un juego tactico, con entornos destruibles, multiples mapas y modos de juego de 1v1, 2v2, 3v3 y el clasico Free For All, para que puedas realizar la mejor estratejia con tus amigos.</section> 
-    </p>
-    <img  class="coliseo" src="resources\imgColiseo.png" width="350">
-    <nav>
-    <a href="#guerreros">nuestros guerreros</a>
-    <a href="#descarga">descarga ahora</a>
-    </nav>
+    <div class="hero">
+        <h1>CrossColiseum</h1>
+
+        <div class="hero-contenido">
+            <p class="presentacion">Un juego de combate en primera persona, en el cual puedes luchar con tu héroe contra los gladiadores enemigos.
+                Disfruta de un juego táctico, con entornos destruibles, múltiples mapas y modos de juego de 1v1, 2v2, 3v3 y el clásico Free For All, para que puedas realizar la mejor estrategia con tus amigos.
+            </p>
+            <img class="coliseo" src="resources/imgColiseo.png" alt="Coliseo de CrossColiseum">
+        </div>
+
+        <nav>
+            <a href="#guerreros">nuestros guerreros</a>
+            <a href="#descarga">descarga ahora</a>
+        </nav>
+    </div>
 </header>
 
 <main>
-   <section id="guerreros">
+    <section id="guerreros">
         <h2>Nuestros Guerreros</h2>
-        <p>fuertes e inquebrantables, se alzan los guerreros, listos para afrontar su proximo reto. Una batalla llena de habilidad, destreza y sobre todo pasión.
+        <p>Fuertes e inquebrantables, se alzan los guerreros, listos para afrontar su próximo reto. Una batalla llena de habilidad, destreza y sobre todo pasión.
             Estas son las personas que prometen alzarte a la victoria en batalla.
         </p>
-    
-    <div class="contenedor-personajes">
-    
-        <div class="tarjeta-personaje">
-        <h3>Kaisser</h3>
-        <img class="character" src="resources/Kaisser.jpeg" >
-        <p>descripción</p>
+
+        <div class="carrusel-wrapper">
+            <button id="izq" class="flecha" aria-label="Ver personaje anterior">◀</button>
+
+            <!-- Las tarjetas se crean desde script.js con agregarPersonaje() -->
+            <div id="contenedor-personajes" class="contenedor-personajes"></div>
+
+            <button id="der" class="flecha" aria-label="Ver personaje siguiente">▶</button>
         </div>
-        
-        <div class="tarjeta-personaje">
-        <h3>Fiuson</h3>
-        <img class="character" src="resources/Fiuson.jpeg">
-        <p>descripción</p>
+    </section>
+
+    <section id="modos">
+        <h2>Modos de juego</h2>
+
+        <div class="contenedor-modos">
+            <!-- Cuando tengas los logos, cambia cada <div class="logo-modo"> por:
+                 <img class="logo-modo" src="resources/tu-logo.png" alt="Logo 1v1"> -->
+            <div class="modo">
+                <div class="logo-modo" role="img" aria-label="Logo del modo 1v1"></div>
+                <h3>1v1</h3>
+                <p>descripción</p>
+            </div>
+
+            <div class="modo">
+                <div class="logo-modo" role="img" aria-label="Logo del modo 2v2"></div>
+                <h3>2v2</h3>
+                <p>descripción</p>
+            </div>
+
+            <div class="modo">
+                <div class="logo-modo" role="img" aria-label="Logo del modo 3v3"></div>
+                <h3>3v3</h3>
+                <p>descripción</p>
+            </div>
+
+            <div class="modo">
+                <div class="logo-modo" role="img" aria-label="Logo del modo Free For All"></div>
+                <h3>Free For All</h3>
+                <p>descripción</p>
+            </div>
         </div>
+    </section>
 
-        <div class="tarjeta-personaje">
-        <h3>Iptuac</h3>
-        <img class="character" src="resources/Iptuac.jpeg">
-        <p>descripción</p>
-        </div>
-
-        <div class=" tarjeta-personaje">
-            <h3>Noze</h3>
-            <img class="character" src="resources/noze.jpeg">
-            <p>descripción</p>
-        </div>
-
-        <div class=" tarjeta-personaje">
-            <h3>Reinzon</h3>
-            <img class="character" src="resources/Reinzon.jpeg">
-            <p>descripción</p>
-        </div>
-
-        <div class=" tarjeta-personaje">
-            <h3>Alberdo</h3>
-            <img class="character" src="resources/Alberdo.jpeg">
-            <p>descripción</p>
-        </div>
-
-        <div class=" tarjeta-personaje">
-            <h3>Faunther</h3>
-            <img class="character" src="resources/Faunther.jpeg">
-            <p>descripción</p>
-        </div>
-
-        <div class=" tarjeta-personaje">
-            <h3>Gersul</h3>
-            <img class="character" src="resources/Gersul.jpeg">
-            <p>descripción</p>
-        </div>
-
-        <div class=" tarjeta-personaje">
-            <h3>Sukumaru</h3>
-            <img class="character" src="resources/Sukumaru.jpeg">
-            <p>descripción</p>
-        </div>
-
-    </div>
-   </section> 
-
-   <section id="descarga"> 
-    <h2>descarga</h2>
-    <p>descarga el juego de desde nuestra pagina de steam o dando <a href="https://www.steam.com" class="enlace" >click aqui</a></p>
-   </section>
-
-
-
+    <section id="descarga">
+        <h2>Descarga</h2>
+        <p>Descarga el juego desde nuestra página de Steam o dando <a href="https://www.steam.com" class="enlace">click aquí</a></p>
+    </section>
 </main>
 
 <footer>
     <section id="contactos">
-        <h2>contactanos</h2>
+        <h2>Contáctanos</h2>
+
+        <!-- Reemplaza cada href="#contactos" por tu enlace real cuando lo tengas -->
+        <div class="redes">
+            <a href="#contactos" aria-label="Instagram"><img src="resources/instagram.png" alt="Instagram"></a>
+            <a href="#contactos" aria-label="Twitter"><img src="resources/twitter.png" alt="Twitter"></a>
+            <a href="#contactos" aria-label="Gmail"><img src="resources/gmail.png" alt="Gmail"></a>
+        </div>
     </section>
 </footer>
+
 <script src="script.js"></script>
 </body>
 </html>
