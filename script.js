@@ -115,7 +115,7 @@ window.addEventListener('resize', actualizarFlechas);
 agregarPersonaje("Kaisser", "resources/Kaisser.jpeg", "Descripción");
 agregarPersonaje("Fiuson", "resources/Fiuson.jpeg", "Descripción");
 agregarPersonaje("Iptuac", "resources/Iptuac.jpeg", "Descripción");
-agregarPersonaje("Noze", "resources/noze.jpeg", "Descripción");
+agregarPersonaje("Noze", "resources/Noze.jpeg", "Descripción");
 agregarPersonaje("Reinzon", "resources/Reinzon.jpeg", "Descripción");
 agregarPersonaje("Alberdo", "resources/Alberdo.jpeg", "Descripción");
 agregarPersonaje("Faunther", "resources/Faunther.jpeg", "Descripción");
